@@ -113,7 +113,7 @@ graph TD
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/gouravez/resume-parser-hackathon.git
+git clone https://github.com/Nikhil170224/Resume-Parser.git
 cd resume-parser-hackathon
 ```
 ### 2️⃣ Create a Virtual Environment
@@ -300,7 +300,7 @@ Response Example:
 {
   "id": "a1b2c3d4-e5f6-7890-abcd-1234567890ef",
   "status": "completed",
-  "fileName": "Gourav_Resume.pdf",
+  "fileName": "Nikhil_Resume.pdf",
   "uploadedAt": "2025-11-05T07:10:12.107512Z",
   "processedAt": "2025-11-05T07:10:48.087159Z"
 }
